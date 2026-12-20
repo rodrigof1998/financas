@@ -1,0 +1,16 @@
+{
+  "name": "Finanças — gestão da casa",
+  "short_name": "Finanças",
+  "description": "Registo rápido de despesas, extratos, orçamentos e objetivos.",
+  "lang": "pt-PT",
+  "start_url": "./#/registar",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f2f7",
+  "theme_color": "#2370cd",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
